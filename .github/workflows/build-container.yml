@@ -192,7 +192,7 @@ jobs:
           done
 
       - name: Log in to ghcr.io
-        uses: redhat-actions/podman-login@50c2d9a331bb67c8fdab99b86455fad05e2e3252 # v2
+        uses: redhat-actions/podman-login@7719287bc958425c28c9137c5c95a2c13dae854b # v2
         with:
           registry: ghcr.io/erhardtconsulting
           username: ${{ github.actor }}
@@ -200,7 +200,7 @@ jobs:
 
       - name: Log in to Quay.io
         if: ${{ inputs.push-quay }}
-        uses: redhat-actions/podman-login@50c2d9a331bb67c8fdab99b86455fad05e2e3252 # v2
+        uses: redhat-actions/podman-login@7719287bc958425c28c9137c5c95a2c13dae854b # v2
         with:
           registry: quay.io/erhardtconsulting
           username: ${{ secrets.QUAYIO_USERNAME }}
@@ -208,7 +208,7 @@ jobs:
 
       - name: Log in to Docker Hub
         if: ${{ inputs.push-docker }}
-        uses: redhat-actions/podman-login@50c2d9a331bb67c8fdab99b86455fad05e2e3252 # v2
+        uses: redhat-actions/podman-login@7719287bc958425c28c9137c5c95a2c13dae854b # v2
         with:
           registry: docker.io
           username: ${{ secrets.DOCKERHUB_USERNAME }}
