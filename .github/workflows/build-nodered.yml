@@ -5,8 +5,7 @@ on:
     branches:
       - main
     paths:
-      - 'nodered/Dockerfile'
-      - 'nodered/root/**'
+      - 'nodered/**'
       - '.github/workflows/build-container.yml'
       - '.github/workflows/build-nodered.yml'
 
