@@ -1,12 +1,11 @@
 name: "Node-RED: Build Container Image / Pull Request"
 
 on:
-  push:
+  pull_request:
     branches:
       - main
     paths:
-      - 'nodered/Dockerfile'
-      - 'nodered/root/**'
+      - 'nodered/**'
       - '.github/workflows/build-container.yml'
       - '.github/workflows/build-nodered-pr.yml'
 
