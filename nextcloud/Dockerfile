@@ -1,4 +1,4 @@
-FROM ghcr.io/erhardtconsulting/base-php:8.3.13@sha256:1c6958c6ebf9393fa545f14d1eb1595683305afac5826fd8c3660658966ab73c
+FROM ghcr.io/erhardtconsulting/base-php:8.3.13@sha256:2202d234992e651914eab333edb60a277bf7befc7f56650cc834fb06c4629714
 
 # Nextcloud gpg key for verification
 ARG NEXTCLOUD_GPG="2880 6A87 8AE4 23A2 8372  792E D758 99B9 A724 937A"
