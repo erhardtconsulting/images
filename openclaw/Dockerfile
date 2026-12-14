@@ -5,7 +5,7 @@ FROM docker.io/library/maven:3.10.2-eclipse-temurin-25@sha256:b4410cb65ff3657c71
 FROM ghcr.io/openclaw/openclaw:2026.12.10@sha256:83932ec7d86b351263a7670bc2bb15614afbbefcfde7d77dc8189e481ab73e22 AS base
 
 # renovate: datasource=github-releases depName=yt-dlp/yt-dlp versioning=pep440
-ARG YTDLP_VERSION="2026.12.06"
+ARG YTDLP_VERSION="2026.12.12"
 
 USER root
 
