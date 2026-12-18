@@ -32,7 +32,7 @@ jobs:
   call-build-workflow:
     name: Build & Push
     needs: get-version
-    uses: erhardtconsulting/images/.github/workflows/build-container.yml@dae30ded7fbcf6b5b4f79e05d13a34fea3a4fea5 # main
+    uses: erhardtconsulting/images/.github/workflows/build-container.yml@5efec2511672fa6ddefd5d13b730c2535053728d # main
     with:
       image: "freshrss"
       dockerfile: "Dockerfile"
