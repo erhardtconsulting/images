@@ -30,7 +30,7 @@ jobs:
   call-build-workflow:
     name: Build
     needs: get-version
-    uses: erhardtconsulting/images/.github/workflows/build-container.yml@c519ce49c23bd846a0244d0f477db9a74d8d1a9a # main
+    uses: erhardtconsulting/images/.github/workflows/build-container.yml@6ae147ade92c179f31396dd58fbae1f7d2449386 # main
     with:
       image: "base-php"
       dockerfile: "8.4.Dockerfile"
