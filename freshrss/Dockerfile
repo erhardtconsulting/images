@@ -4,7 +4,7 @@ FROM ghcr.io/erhardtconsulting/base-php:8.4.2@sha256:55eb7fc32e562b78b0d18eadb27
 ARG TARGETARCH
 
 # renovate: datasource=github-tags depName=FreshRSS/FreshRSS versioning=semver
-ARG FRESHRSS_VERSION="1.31.0"
+ARG FRESHRSS_VERSION="1.31.1"
 
 RUN set -eux; \
     # Install PHP extensions
