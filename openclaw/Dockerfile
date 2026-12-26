@@ -2,7 +2,7 @@ FROM ghcr.io/denoland/deno:bin-2.9.10@sha256:dcadea25f8b10026c9242f00d966e51563e
 FROM ghcr.io/astral-sh/uv:0.13.17@sha256:8378047194bd6f361220fb1a9af9cebb3f348ae967f2c7d5997d47fc3dd64fe9 AS uv
 FROM docker.io/library/eclipse-temurin:25.0.5_8-jdk-noble@sha256:3c35c595580ae3342eb34e5832e8e516ded8e767efa4a5fe61b8644d44847b8e AS temurin
 FROM docker.io/library/maven:3.10.3-eclipse-temurin-25@sha256:76d19431f9ac48f100fc7b0ba10590c643816dfbe302edc8edeca954c4772cbd AS maven
-FROM ghcr.io/openclaw/openclaw:2026.12.10@sha256:83932ec7d86b351263a7670bc2bb15614afbbefcfde7d77dc8189e481ab73e22 AS base
+FROM ghcr.io/openclaw/openclaw:2026.12.21@sha256:38464f4e1e145342bb937df81968ef6883ecd02e8db7acb71a1cbf0c00a4d791 AS base
 
 # renovate: datasource=github-releases depName=yt-dlp/yt-dlp versioning=pep440
 ARG YTDLP_VERSION="2026.12.12"
