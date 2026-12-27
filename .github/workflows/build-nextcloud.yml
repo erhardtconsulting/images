@@ -32,7 +32,7 @@ jobs:
   call-build-workflow:
     name: Build & Push
     needs: get-version
-    uses: erhardtconsulting/images/.github/workflows/build-container.yml@f23aec93f2416d93c884334e494848db4dffadda # main
+    uses: erhardtconsulting/images/.github/workflows/build-container.yml@462f2ca481ab71dad69b232f3057d24b7e07363d # main
     with:
       image: "nextcloud"
       dockerfile: "Dockerfile"
