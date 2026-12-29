@@ -30,7 +30,7 @@ jobs:
   call-build-workflow:
     name: Build
     needs: get-version
-    uses: erhardtconsulting/images/.github/workflows/build-container.yml@466ea3ff8a73659dca06f04093ce0a699a670a55 # main
+    uses: erhardtconsulting/images/.github/workflows/build-container.yml@39826dc81be6868907b18badeb69cb7b295e5625 # main
     with:
       image: "nodered"
       dockerfile: "Dockerfile"
