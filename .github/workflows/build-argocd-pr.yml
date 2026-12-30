@@ -31,7 +31,7 @@ jobs:
   call-build-workflow:
     name: Build & Push
     needs: get-version
-    uses: erhardtconsulting/images/.github/workflows/build-container.yml@638da8a023688b24efda4787bc3549d1012c9067 # main
+    uses: erhardtconsulting/images/.github/workflows/build-container.yml@1c1ef2570058afc2f6dd326855f65dbd7dd8010d # main
     with:
       image: "argocd"
       dockerfile: "Dockerfile"
