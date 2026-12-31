@@ -31,7 +31,7 @@ jobs:
   call-build-workflow:
     name: Build
     needs: get-version
-    uses: erhardtconsulting/images/.github/workflows/build-container.yml@b8ba26d65a5e0702fd531b3a25c30d047ba783a4 # main
+    uses: erhardtconsulting/images/.github/workflows/build-container.yml@0118594f14aff71f6a23eda401385d236809ee21 # main
     with:
       image: "init-postgres"
       dockerfile: "pg18.Dockerfile"
