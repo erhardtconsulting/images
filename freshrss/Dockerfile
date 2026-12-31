@@ -1,4 +1,4 @@
-FROM ghcr.io/erhardtconsulting/base-php:8.4.2@sha256:c7e61f05387e312ec6925d25b39b10620c507bb8771a2e4bd2ccfb9cc0a843f7
+FROM ghcr.io/erhardtconsulting/base-php:8.4.2@sha256:12bd0ab1fa0152a8514ee4601246f6922ac098e64dee230531d440ff3d799487
 
 # Get target arch
 ARG TARGETARCH
