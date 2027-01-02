@@ -31,7 +31,7 @@ jobs:
   call-build-workflow:
     name: Build
     needs: get-version
-    uses: erhardtconsulting/images/.github/workflows/build-container.yml@3bc7d1d51288b2c8f623670ebd1cd31ee6261079 # main
+    uses: erhardtconsulting/images/.github/workflows/build-container.yml@509f2145d8fdfffcf35563461d935f811de94bf6 # main
     with:
       image: "gatus"
       dockerfile: "Dockerfile"
